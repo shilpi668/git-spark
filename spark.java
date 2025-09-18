@@ -4,9 +4,13 @@ class spark{
     }
     public void payment(){
         System.out.println("m1");
+    
     }
     public void notifyuser(){
-        System.out.print("hello user");
+        System.out.println("hello user");
+    }
+    public void Auth(){
+        System.out.println("Auth");
     }
 
 }
